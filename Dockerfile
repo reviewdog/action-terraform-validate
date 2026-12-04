@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 ARG REVIEWDOG_VERSION=v0.21.0
 
